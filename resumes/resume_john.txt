@@ -1,0 +1,5 @@
+Name: John Doe
+Email: john@example.com
+
+Skills: Python, Machine Learning, SQL, Django
+Experience: 3 years of Python development. Built machine learning projects.

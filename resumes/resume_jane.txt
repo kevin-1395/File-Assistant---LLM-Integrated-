@@ -1,0 +1,5 @@
+Name: Jane Smith
+Email: jane@example.com
+
+Skills: Java, HTML, CSS, JavaScript
+Experience: 2 years of web development.

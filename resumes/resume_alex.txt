@@ -1,0 +1,5 @@
+Name: Alex Brown
+Email: alex@example.com
+
+Skills: Python, Deep Learning, TensorFlow, SQL
+Experience: 4 years of Python development. Worked on AI and deep learning projects.
